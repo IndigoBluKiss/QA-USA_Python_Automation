@@ -1,18 +1,55 @@
-# This is a sample Python script.
+import data
+import helpers
 
-# Press Shift+F10 to execute it or replace it with your code.
-# Press Double Shift to search everywhere for classes, files, tool windows, actions, and settings.
+class TestUrbanRoutes:
+    @classmethod
+    def setup_class(cls):
+        if helpers.is_url_reachable(data.URBAN_ROUTES_URL):
+            print("Connected to the Urban Routes server")
+        else:
+            print("Cannot connect to Urban Routes. Check the server is on and still running")
 
 
-def print_hi(name):
-    # Use a breakpoint in the code line below to debug your script.
-    print(f'Hi, {name}')  # Press Ctrl+F8 to toggle the breakpoint.
+    def test_set_route(self):
+        # Add in S8
+        print("function created for set route")
+        pass
 
+    def test_select_plan(self):
+        # Add in S8
+        print("function created for select plan")
+        pass
 
-# Press the green button in the gutter to run the script.
-if __name__ == '__main__':
-    print_hi('PyCharm')
+    def test_fill_phone_number(self):
+        # Add in S8
+        print("function created for phone number")
+        pass
 
-# See PyCharm help at https://www.jetbrains.com/help/pycharm/
+    def test_fill_card(self):
+        # Add in S8
+        print("function created for card")
+        pass
+
+    def test_comment_for_driver(self):
+        # Add in S8
+        print("function created for driver comments")
+        pass
+
+    def test_order_blanket_and_handkerchiefs(self):
+        # Add in S8
+        print("function created for blanket and handkerchief orders")
+        pass
+
+    def test_order_2_ice_creams(self):
+        number_of_ice_creams = 2
+        for i in range(number_of_ice_creams):
+            # Add in S8
+            print("function created for 2 ice cream orders")
+            pass
+
+    def test_car_search_model_appears(self):
+        # Add in S8
+        print("function created for car search model to appear")
+        pass
 
 
