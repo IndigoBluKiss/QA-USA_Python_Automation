@@ -133,4 +133,3 @@ class UrbanRoutesPage:
 
     def get_car_search_text(self):
         return self.driver.find_element(*self.CAR_SEARCH_TEXT).text
-
